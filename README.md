@@ -1,6 +1,6 @@
-# NIP
+# Contrastive Pre-Training for Object Detection
 
-Project Neural Information Processing
+Neural Information Processing Project supervised by Youssef Kashef
 
 Project Group: Harm Kube, Elena Bank, Clara Biedermann, Janis Peters, Gregor Voigts
 
